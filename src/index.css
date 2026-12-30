@@ -1,0 +1,60 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.1);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 0.875rem;
+}
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.summary strong { font-size: 1.5rem; }
+
+@media (max-width: 480px) {
+  .app { padding: 12px 8px; }
+  .card { padding: 14px; }
+  th, td { padding: 6px 4px; font-size: 0.875rem; }
+}
