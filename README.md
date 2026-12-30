@@ -22,4 +22,4 @@ npm run dev
 Lalu buka http://localhost:5173
 
 ## Aplikasi online
-[Link vercel]
+https://fe-proyeksi-properti.vercel.app/
